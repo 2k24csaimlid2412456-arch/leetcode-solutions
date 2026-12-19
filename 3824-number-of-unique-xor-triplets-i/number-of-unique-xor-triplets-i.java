@@ -7,7 +7,7 @@ class Solution {
             return 2;
         }
         while(n>0){
-          n>>=1;
+          n/=2;
           result*=2;
         }
         return result;
